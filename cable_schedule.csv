@@ -1,0 +1,30 @@
+Route ID,Route Type,Rack Group,Approximate length (m)
+TRAY-1,Horizontal rack-row tray,R01-R08,5.5
+DROP-01,Individual rack drop,R01,0.15
+DROP-02,Individual rack drop,R02,0.15
+DROP-03,Individual rack drop,R03,0.15
+DROP-04,Individual rack drop,R04,0.15
+DROP-05,Individual rack drop,R05,0.15
+DROP-06,Individual rack drop,R06,0.15
+DROP-07,Individual rack drop,R07,0.15
+DROP-08,Individual rack drop,R08,0.15
+TRAY-2,Horizontal rack-row tray,R09-R16,5.5
+DROP-09,Individual rack drop,R09,0.15
+DROP-10,Individual rack drop,R10,0.15
+DROP-11,Individual rack drop,R11,0.15
+DROP-12,Individual rack drop,R12,0.15
+DROP-13,Individual rack drop,R13,0.15
+DROP-14,Individual rack drop,R14,0.15
+DROP-15,Individual rack drop,R15,0.15
+DROP-16,Individual rack drop,R16,0.15
+TRAY-3,Horizontal rack-row tray,R17-R24,5.5
+DROP-17,Individual rack drop,R17,0.15
+DROP-18,Individual rack drop,R18,0.15
+DROP-19,Individual rack drop,R19,0.15
+DROP-20,Individual rack drop,R20,0.15
+DROP-21,Individual rack drop,R21,0.15
+DROP-22,Individual rack drop,R22,0.15
+DROP-23,Individual rack drop,R23,0.15
+DROP-24,Individual rack drop,R24,0.15
+RISER-01,Main vertical cable riser,All rack rows,5.65
+MAIN-01,Main distribution tray,Electrical distribution,12.5

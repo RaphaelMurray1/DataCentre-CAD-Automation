@@ -1,0 +1,8 @@
+Equipment Reference,Equipment Type,Illustrative Capacity (kW),Operating Status
+CU-01,Conceptual Cooling Unit,50,Duty
+CU-02,Conceptual Cooling Unit,50,Duty
+CU-03,Conceptual Cooling Unit,50,Duty
+CU-04,Conceptual Cooling Unit,50,Duty
+CU-05,Conceptual Cooling Unit,50,Duty
+CU-06,Conceptual Cooling Unit,50,Standby
+TOTAL INSTALLED,6 Units,300,

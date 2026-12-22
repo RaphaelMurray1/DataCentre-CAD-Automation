@@ -1,0 +1,5 @@
+PDU Reference,Assigned Server Racks,Power Per Rack (kW),Assigned IT Load (kW)
+PDU-01,8,8,64
+PDU-02,8,8,64
+PDU-03,8,8,64
+TOTAL,24,,192
